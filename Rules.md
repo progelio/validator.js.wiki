@@ -18,6 +18,8 @@
 * url
 * domain
 * pattern
+* zip
+* phone
 * compare
 * not
 * any
