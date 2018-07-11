@@ -1,7 +1,5 @@
 # Validator Rules
 
-## v1.0
-
 * required
 * email
 * number
