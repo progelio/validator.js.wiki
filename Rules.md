@@ -14,7 +14,6 @@
 * min
 * length
 * url
-* domain
 * pattern
 * zip
 * phone
